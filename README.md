@@ -1,13 +1,13 @@
 # Privacy Policy for JetVerse
 
-**Effective Date:** October 10, 2025
-**Last Updated:** October 10, 2025
+**Effective Date:** December 22, 2026
+**Last Updated:** December 22, 2026
 
 ## Introduction
 
 Welcome to JetVerse, a military-grade aviation educational platform with an immersive learning experience. This Privacy Policy explains how we collect, use, store, and protect your personal information when you use our mobile application ("App"). By using JetVerse, you agree to the collection and use of information in accordance with this policy.
 
-CyrexTech Ltd ("we," "us," or "our") is committed to protecting your privacy and ensuring transparency about our data practices. This policy applies to all users of the JetVerse application.
+Futureverse Technologies Ltd ("we," "us," or "our") is committed to protecting your privacy and ensuring transparency about our data practices. This policy applies to all users of the JetVerse application.
 
 ---
 
@@ -62,6 +62,7 @@ To provide optimal service and security, we automatically collect:
 - **App version**: For feature availability and bug tracking
 - **Login activity**: Including login timestamps, device information, IP addresses, and location data (city/country level)
 - **Session information**: To manage active sessions and security
+- **Advertising identifiers and ad data**: The advertising ID on your device (where available and permitted), IP address, and information about the ads you view or interact with. This data is collected by Google AdMob when the app loads or shows an ad (see Section 4.7)
 
 ### 1.4 Usage Data and Analytics
 
@@ -144,14 +145,19 @@ We use the collected information for the following purposes:
 - Conduct A/B testing for new features
 - Make data-driven decisions about app development
 
-### 2.5 Security and Fraud Prevention
+### 2.5 Advertising
+- Show ads in the free version of the app, including optional video ads you can watch to earn in-app rewards
+- Confirm that an ad was watched so that we can give you the reward
+- Measure ad performance and prevent ad fraud
+
+### 2.6 Security and Fraud Prevention
 - Detect and prevent unauthorized access
 - Monitor for suspicious activity
 - Enforce our Terms of Service
 - Protect against malicious or harmful activities
 - Maintain data integrity and security
 
-### 2.6 Legal Compliance
+### 2.7 Legal Compliance
 - Comply with applicable laws and regulations
 - Respond to legal requests and prevent harm
 - Enforce our legal rights and policies
@@ -291,7 +297,17 @@ JetVerse integrates with the following third-party services that may collect and
 
 **Purpose:** Display custom fonts in the app
 
-**Important Note:** We do not share your personal information with third parties for marketing purposes. Third-party services are used solely to provide and improve app functionality.
+### 4.7 Google AdMob (Advertising)
+
+**Data Collected:** Advertising ID (where available and permitted), IP address (which may be used to estimate your general location), device information, app interactions, ad views and clicks, and diagnostic data
+
+**Privacy Policy:** https://policies.google.com/privacy
+
+**How Google Uses This Data:** https://policies.google.com/technologies/partner-sites
+
+**Purpose:** Showing ads, giving rewards for watching ads, measuring ad performance, and preventing fraud. Google may use this data to show personalized ads, depending on your device settings, your choices, and where you live.
+
+**Important Note:** We do not give your name, email address, learning progress, or AI conversations to advertisers. Google AdMob collects the data listed in Section 4.7 to provide ads in the app. Other third-party services are used to provide and improve app functionality.
 
 ---
 
@@ -299,7 +315,7 @@ JetVerse integrates with the following third-party services that may collect and
 
 ### 5.1 We Do NOT Sell Your Data
 
-We do not and will never sell your personal information to third parties for their commercial purposes.
+We do not sell your personal information for money. Google AdMob collects certain device and advertising data to show ads in the app, as described in Section 4.7. Some privacy laws may treat this as "sharing" data for advertising. Section 6.4 explains how to limit it.
 
 ### 5.2 Limited Data Sharing
 
@@ -309,6 +325,7 @@ We may share your information only in the following circumstances:
 We share data with trusted service providers who assist us in operating the app:
 - Cloud hosting providers (Firebase/Google Cloud)
 - Analytics providers
+- Advertising providers (Google AdMob)
 - Error tracking services
 - Customer support tools
 
@@ -386,6 +403,12 @@ You can control communications:
 - Opt-out of analytics collection in app settings
 - Note: This does not affect core functionality but may limit personalization
 
+#### Personalized Ads
+- **Android:** Open Settings and search for "Ads" to delete or reset your advertising ID
+- **iPhone and iPad:** Go to Settings → Privacy & Security → Tracking to control whether apps can ask to track you
+- **Google account:** Manage your ad settings at https://myadcenter.google.com
+- Note: You may still see ads, but they may be less relevant to you
+
 #### Email Communications
 - Unsubscribe from marketing emails via link in emails
 - Note: You will still receive essential account and security emails
@@ -441,7 +464,7 @@ We do not knowingly collect personal information from children under 13 (or 16 i
 
 As an educational platform, we take extra care with younger users:
 - Educational content is appropriate for teen and adult learners
-- No targeted advertising to minors
+- The free version of the app shows ads. Parents and guardians can limit personalized ads on a child's device using the steps in Section 6.4
 - Enhanced privacy protections for younger users
 - Parental controls available upon request
 
@@ -491,7 +514,7 @@ JetVerse uses the following technologies:
 - **Session IDs**: To track user sessions
 
 #### Advertising IDs
-- We do **NOT** use advertising IDs or tracking for ad purposes
+- Google AdMob may use your device's advertising ID to show and measure ads and to prevent ad fraud, where your device settings and choices allow it. See Sections 4.7 and 6.4
 
 ### 9.2 Purpose of Technologies
 
@@ -591,7 +614,8 @@ If you are a California resident, you have additional rights:
 - Subject to certain exceptions required by law
 
 #### Right to Opt-Out
-- We do not sell personal information
+- We do not sell personal information for money
+- You can limit the use of your data for personalized advertising as described in Section 6.4
 - You can opt-out of analytics as described in Section 6
 
 #### Right to Non-Discrimination
@@ -690,6 +714,6 @@ If you do not agree with this Privacy Policy, please do not use JetVerse and con
 
 ---
 
-**Document Version:** 1.0
-**Effective Date:** October 10, 2025
-**Last Updated:** October 10, 2025
+**Document Version:** 1.1
+**Effective Date:** December 22, 2026
+**Last Updated:** December 22, 2026
